@@ -1,0 +1,7 @@
+infile,f,a,"",,,"Please enter RMF filename"
+ebdfile,s,hl,"%",,,"Please enter EBD filename"
+shftfile,f,a,,,,"Please enter file with channel shifting info"
+eshftfile,f,h,none,,,"Please enter file with energy shifting info"
+outfile,f,q,"",,,"Please enter output filename"
+clobber,b,h,no,,,"Overwrite output file if it already exists ?"
+mode,s,h,"ql",,,"Mode"

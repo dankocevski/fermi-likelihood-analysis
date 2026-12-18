@@ -1,0 +1,1 @@
+/sdf/home/k/kocevski/LCR/Repository/Scripts/slurm.py

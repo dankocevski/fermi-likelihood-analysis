@@ -1,0 +1,3 @@
+infile,  fr, a, "", , , "Input file name "
+chatter, i, h, 1, 0, 5, "Verbosity level "
+mode,    s, h, "ql",   , , "Mode "

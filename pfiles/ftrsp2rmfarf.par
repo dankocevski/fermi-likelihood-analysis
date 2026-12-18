@@ -1,0 +1,5 @@
+infile,fr,a,"",,,"Input response (RSP) file name "
+rmffile,f,a,"-",,,"Optional output redistribution (RMF) file name "
+arffile,f,a,"-",,,"Optional output effective area (ARF) file name "
+clobber, b, h, "yes",,, "Overwrite existing output file? "
+mode,    s, h, "ql",   , , "Mode "

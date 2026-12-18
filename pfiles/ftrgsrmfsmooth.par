@@ -1,0 +1,6 @@
+infile,f,a,"",,,"Name of input response file"
+imgfile,f,a,"",,,"Name of input file with image data"
+order ,i,a,"",,,"Grating order"
+outfile,f,a,"",,,"Name of output response file"
+clobber,b,h,yes,,,"Delete outfile if it exists"
+mode,s,h,"ql",,,"Mode"

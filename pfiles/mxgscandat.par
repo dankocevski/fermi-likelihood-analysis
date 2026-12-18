@@ -1,0 +1,50 @@
+scanflist,f,a,"scancur.fits",,,"scancur file or file list (@filelist)"
+outfname,f,a,"test_scandat.fits",,,"output filename"
+pibandfname,f,a,"DEF",,,"PIBAND filename (DEF: 40-80, 80-200, 200-400, 40-400)"
+
+evtflist,f,a,"evtfile.fits",,,"Source event file or file list (@filelist)"
+bevtflist,f,a,"bgdfile.fits",,,"BGD event file or list file (@filelist)"
+
+srcregfile,f,a,"src.reg",,,"Source region filename"
+bgdregfile,f,a,"bgd.reg",,,"BGD region filename"
+bgdscale,r,a,-1.0,,,"BGD/Source region scale factor (if LC-type BGD, enter -1)"
+
+mjd_start,r,a,55100.0,,,"Start time (mjd)"
+mjd_end,r,a,55200.0,,,"End time (mjd)"
+
+phindx,r,a,2.1,,,"Spectrum powerlaw index (2.1)"
+nh,r,a,0.35,,,"Spectrum N_H (10^22 cm^-2) (0.35)"
+
+src_dcolphi_max,r,a,1.7,,,"Source region del(col_phi) max. (degree)"
+src_dcoltha_max,r,a,1.5,,,"Source region del(col_theta) max. (degree)"
+bgd_dcoltha_min,r,a,1.5,,,"Background region del(col_theta) min. (degree)"
+bgd_dcoltha_max,r,a,4.5,,,"Background region del(col_theta) max. (degree)"
+evt_colphi_max,r,a,38.5,,,"event col_phi max.(degree)"
+
+dlpath,i,a,0,,,"Data downlink path (0: Low, 1: Med)"
+effcalc,i,a,1,,,"Efficiency calculation (0: No, 1: Yes)"
+
+gtifile0,f,a,"DEF",,,"Name of CAM_0 GTI fits file"
+gtifile1,f,a,"DEF",,,"Name of CAM_1 GTI fits file"
+gtifile2,f,a,"DEF",,,"Name of CAM_2 GTI fits file"
+gtifile3,f,a,"DEF",,,"Name of CAM_3 GTI fits file"
+gtifile4,f,a,"DEF",,,"Name of CAM_4 GTI fits file"
+gtifile5,f,a,"DEF",,,"Name of CAM_5 GTI fits file"
+gtifile6,f,a,"DEF",,,"Name of CAM_6 GTI fits file"
+gtifile7,f,a,"DEF",,,"Name of CAM_7 GTI fits file"
+gtifile8,f,a,"DEF",,,"Name of CAM_8 GTI fits file"
+gtifile9,f,a,"DEF",,,"Name of CAM_9 GTI fits file"
+gtifile10,f,a,"DEF",,,"Name of CAM_A GTI fits file"
+gtifile11,f,a,"DEF",,,"Name of CAM_B GTI fits file"
+
+leapsecfile,f,h,"CALDB",,,"Input leap second file (or CALDB, REFDATA)"
+ldparm,f,h,"CALDB",,,"List of LDPARM files (or CALDB)"
+hvbithist,f,h,"CALDB",,,"List of HVBIT history files (or CALDB)"
+mfptabbe,f,h,"CALDB",,,"File name of mean free path for BE (or CALDB)"
+mfptabxe,f,h,"CALDB",,,"File name of mean free path for XE (or CALDB)"
+ssdockinfo,f,h,"CALDB",,,"File name of shuttle docking dates (or CALDB)"
+
+clobber,b,h,"YES",,,"Overwrite existing output file? "
+chatter,i,h,1,,,"Chatter flag"
+history, b, h,"YES",,,"Write HISTORY keywords in copied HDU? "
+mode,s,h,"ql",,,"Mode"

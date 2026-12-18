@@ -1,0 +1,1501 @@
+<?xml version="1.0" ?>
+<source_library title="source library">
+
+<!-- Point Sources -->
+
+<!-- Sources between [0.0,4.4) degrees of ROI center -->
+<source ROI_Center_Distance="3.985" name="3FGL J2017.3+0602" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 3.98483912553 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="3.68693313726"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.0863"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="3717.704102"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1675.682495"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="304.349"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="6.0483"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="2.792" name="3FGL J2021.9+0630" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 2.79171559026 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.17767042862"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.05633"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2352.145020"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="305.485"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="6.5025"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="4.293" name="3FGL J2024.6+0309" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 4.29255203349 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="5.22788192944"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.91382"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2968.841797"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="306.154"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="3.159"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="3.474" name="3FGL J2028.7+1012" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 3.47391357695 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.84109758289"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.45345"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1238.127441"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="307.191"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.2071"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="4.061" name="3FGL J2035.3+1055" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 4.06131594252 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="4.55705915711"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.46787"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="795.262146"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="308.827"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.9235"/>
+	</spatialModel>
+</source>
+
+<!-- Sources between [4.4,8.8) degrees of ROI center -->
+<source ROI_Center_Distance="8.302" name="3FGL J2006.6+0150" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 8.30184400599 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="2.93714264878"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.87221"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3550.855225"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="301.659"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="1.846"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="4.594" name="3FGL J2014.5+0648" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 4.5941153866 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="3.72809727154"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.91521"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="4406.305176"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="303.641"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="6.8096"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="7.791" name="3FGL J2026.3+1430" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 7.79118968788 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.03244159783"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.15901"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1701.128540"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="306.587"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="14.5146"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="5.496" name="3FGL J2031.8+1223" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 5.49610692412 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.11145931639"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.44506"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1186.721558"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="307.953"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="12.3874"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="5.032" name="3FGL J2034.3+1155" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 5.03199501858 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.57615760321"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.47496"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1511.805298"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="308.585"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="11.9222"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="5.958" name="3FGL J2039.7+1237" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 5.95764242751 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="3.61561705597"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.09749"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2939.462158"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="309.937"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="12.6259"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="4.688" name="3FGL J2042.1+0247" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 4.68789065085 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-13" value="9.02218675203"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.25992"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.999584"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1176.68"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="310.536"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="2.793"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="7.357" name="3FGL J2043.6+0001" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 7.356642802 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-15" value="7.75188629108"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.68966"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="5769.138184"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="310.901"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="0.0288"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="4.573" name="3FGL J2044.0+1035" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 4.57303135528 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.50375132953"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.29085"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1392.610352"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="311.0"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.5902"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="5.305" name="3FGL J2047.1+1054" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 5.30513412511 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.29068877752"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="0.500252"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="1661.784180"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2634.546387"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="311.778"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.9144"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="5.189" name="3FGL J2049.7+1002" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 5.18904812688 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.69276788767"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.40325"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="854.312683"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="312.44"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.045"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="5.086" name="3FGL J2050.2+0409" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 5.08614803502 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.60952848272"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.06692"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1928.919189"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="312.568"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="4.1534"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="7.262" name="3FGL J2052.7+1217" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 7.26184288411 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="3.64701595746"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.25027"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1333.575562"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="313.196"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="12.2976"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="8.597" name="3FGL J2055.0+0016" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 8.59749590515 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.1056436257"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.733"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="5074.204590"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="313.751"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="0.2676"/>
+	</spatialModel>
+</source>
+
+<!-- Sources between [8.8,13.2) degrees of ROI center -->
+<source ROI_Center_Distance="12.950" name="3FGL J1942.7+1033" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 12.9503763599 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.29912009569"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.81827"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3345.047119"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="295.693"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.55"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="12.538" name="3FGL J1949.0+1312" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 12.5378598318 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="9.06860104046"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.16185"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2600.327148"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="297.257"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="13.2095"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="11.835" name="3FGL J1950.2+1215" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 11.8348917475 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="7.13736882096"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.62603"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="553.643616"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="297.559"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="12.2551"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="11.679" name="3FGL J1955.1+1357" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 11.678522349 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="9.10011540949"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.23879"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1308.920532"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="298.797"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="13.9544"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="10.380" name="3FGL J1955.9+0212" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 10.380006156 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="2.94532227654"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.92726"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="4041.522949"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="298.977"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="2.2063"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="12.987" name="3FGL J1958.1-0243" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 12.9873025196 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="8.10834819426"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.74044"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="404.850098"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="299.527"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-2.7214"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="9.006" name="3FGL J2014.3-0047" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 9.00621060491 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="4.98325474852"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.83205"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3938.188232"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="303.575"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-0.7938"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="10.478" name="3FGL J2014.9+1623" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 10.4779178319 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="4.92923735683"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.40985"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1113.708984"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="303.743"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="16.3978"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="9.634" name="3FGL J2015.2-0138" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 9.63406046342 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="4.52197551322"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.15194"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1593.625366"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="303.812"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-1.647"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="12.728" name="3FGL J2031.0+1937" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 12.7282964937 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="4.24406264798"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.82566"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3806.570557"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="307.761"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="19.6188"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="10.581" name="3FGL J2043.2+1711" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 10.5805715123 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="6.49771122324"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.57885"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="4525.809082"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="963.316528"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="310.816"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="17.1836"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="9.102" name="3FGL J2055.2-0019" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 9.10218561744 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.11210851997"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.62479"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="6709.830078"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="313.807"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-0.3318"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="10.774" name="3FGL J2055.6+1609" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 10.7736577051 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="6.17545185995"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.49513"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="872.693054"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="313.901"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="16.1561"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="11.959" name="3FGL J2104.2-0211" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 11.9588053838 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-15" value="3.23101416532"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.524"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="8835.631836"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="316.052"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-2.1909"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="13.188" name="3FGL J2108.6-0250" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 13.1881269268 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.91664006443"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.93786"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3611.389160"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="317.173"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-2.842"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="11.800" name="3FGL J2109.4+1437" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 11.8002541382 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="7.9081550336"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.73247"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="445.743286"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="317.359"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="14.6197"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="9.456" name="3FGL J2110.0+0442" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 9.45596148475 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="5.72568522542"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.06318"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2533.455322"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="317.513"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="4.7045"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="9.262" name="3FGL J2110.0+0812" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 9.26199343881 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.49962074009"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.32527"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="931.572815"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="317.518"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="8.2021"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="9.938" name="3FGL J2112.7+0819" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 9.9381138745 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="2.80185132772"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.8063"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="5171.335449"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="318.19"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="8.3254"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="11.703" name="3FGL J2115.2+1215" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 11.7027036181 degrees away from ROI center -->
+	<!-- Source is outside specified radius limit of 0.01 -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="8.82525728386"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.16128"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2228.387451"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="318.822"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="12.2596"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="12.763" name="3FGL J2116.9+1343" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 12.7625794389 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.99162802678"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.35548"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1419.044556"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="319.234"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="13.7281"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="13.126" name="3FGL J2118.4+0013" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 13.126250709 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.85502875132"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.93857"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3798.127441"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="319.602"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="0.2316"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="12.650" name="3FGL J2123.6+0533" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 12.6498846651 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.48426008497"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.17206"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1467.519897"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="320.921"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="5.5629"/>
+	</spatialModel>
+</source>
+
+<!-- Sources between [13.2,17.6) degrees of ROI center -->
+<source ROI_Center_Distance="17.499" name="3FGL J1925.7+1228" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.4989692854 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="4.31530375669"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.60593"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="748.335327"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="291.428"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="12.4672"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="15.562" name="3FGL J1931.1+0937" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 15.5616967184 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.8271775112"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.86719"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3440.952881"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="292.783"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="9.6305"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="14.809" name="3FGL J1933.4+0727" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 14.8085888667 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.21138721883"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.74337"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="7098.471191"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="293.351"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="7.4641"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.489" name="3FGL J1944.0-0535" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.4893570796 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.79045377157"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.34605"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1651.494751"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="296.0"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-5.5906"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="16.609" name="3FGL J1957.9-0712" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 16.6092360094 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="5.12455800451"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.37879"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1120.994263"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="299.484"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-7.2108"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="16.089" name="3FGL J1959.5+2047" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 16.0894504832 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-11" value="1.08396538273"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.336"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="1411.669189"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="799.309692"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="299.893"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="20.7978"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="16.514" name="3FGL J2016.4-0905" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 16.5136675508 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="3.27562982164"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.9846"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2073.791260"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="304.102"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-9.0836"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="15.856" name="3FGL J2024.4-0848" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 15.8560830257 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.55003031352"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.70261"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="6382.032715"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="306.102"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-8.8086"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="14.618" name="3FGL J2025.6-0736" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 14.6175451665 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-11" value="5.36280950203"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.18155"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.145472"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="496.426"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="306.422"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-7.6013"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="13.290" name="3FGL J2030.2-0622" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 13.2896075644 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="2.91590796647"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.64073"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="663.623779"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="307.57"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-6.3714"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.423" name="3FGL J2046.7-1011" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.4229340724 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-15" value="5.72177870947"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.60921"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="7480.486328"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="311.684"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-10.1874"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="16.038" name="3FGL J2051.3-0828" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 16.0377481932 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.2527482067"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="0.5"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="1593.916504"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2402.632812"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="312.828"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-8.4796"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="15.071" name="3FGL J2059.9+2029" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 15.070623163 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.15612456674"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.57619"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="731.464966"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="314.995"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="20.488"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="16.249" name="3FGL J2104.7+2113" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 16.2491178782 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="2.03354653537"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.05133"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3947.071777"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="316.193"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="21.2282"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="16.827" name="3FGL J2121.0+1901" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 16.827141321 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="2.3926160532"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.15826"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1035.029175"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="320.269"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="19.0235"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.579" name="3FGL J2134.1-0152" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.5794369535 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.25439730218"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.2075"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1035.404297"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="323.532"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-1.8702"/>
+	</spatialModel>
+</source>
+
+<!-- Sources between [17.6,22.0] degrees of ROI center -->
+<source ROI_Center_Distance="21.873" name="3FGL J1904.9+0818" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.872547124 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.21257238733"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.29699"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3254.334717"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="286.243"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="8.306"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.432" name="3FGL J1906.6+0720" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 21.4315905523 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="3.94137326942"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.35656"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.208013"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1952.65"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="286.671"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="7.3339"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.161" name="3FGL J1907.9+0602" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 21.1608291309 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-10" value="1.08393842513"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.85672"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="4464.315918"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="756.555054"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="286.986"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="6.0393"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.083" name="3FGL J1908.9+1022" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.0826420595 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="4.49465551583"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.58536"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="812.127869"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="287.228"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.3749"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.438" name="3FGL J1910.9+0906" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 20.4384054438 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="3.19624014755"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.25982"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.0904648"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="2569.68"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="287.744"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="9.1005"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.601" name="3FGL J1911.7+0307" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 20.6013568888 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="3.66655138325"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.32222"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1859.113770"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="287.931"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="3.1301"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.937" name="3FGL J1913.0+0910" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 19.9372355494 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="3.75331276475"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.60497"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="2114.152588"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2143.030762"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="288.261"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="9.182"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.485" name="3FGL J1915.2+0954" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 19.4850732804 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-11" value="3.16806095246"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.60776"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.999946"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="566.944"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="288.802"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="9.9084"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.504" name="3FGL J1915.9+1112" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 19.5036044496 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="6.75378503123"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.65012"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.423581"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1043.56"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="289.0"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="11.2162"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.518" name="3FGL J1919.0+0452" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.5180215962 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="2.29263418146"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.59627"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="770.719116"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="289.761"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="4.8739"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.360" name="3FGL J1919.9+1407" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 19.3596939882 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="2.20085516651"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.69451"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.218096"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1604.68"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="289.981"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="14.1179"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.670" name="3FGL J1921.2+0136" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.6699704258 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.3021410122"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.34085"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1122.751709"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="290.307"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="1.6072"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.429" name="3FGL J1921.2+1506" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 19.4292631355 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-11" value="2.82260395612"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.56969"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.999999"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="597.586"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="290.308"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="15.1095"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.482" name="3FGL J1921.6+1934" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.4821958705 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="9.66287054711"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.49358"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1088.013184"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="290.407"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="19.5813"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.609" name="W51C" type="DiffuseSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 18.6089612722 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-11" value="2.51937949669"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.12452"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.103522"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1362.49"/>
+	</spectrum>
+	<spatialModel file="/nfs/slac/g/ki/ki08/kocevski/Likelihood/ExtendedSources/Templates/W51C.fits" map_based_integral="true" type="SpatialMap">
+		<parameter free="0" max="1000" min="0.001" name="Prefactor" scale="1" value="1"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.935" name="3FGL J1925.4+1605" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.9347808468 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="2.48202803796"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.38318"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1204.711670"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="291.353"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="16.0962"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.578" name="3FGL J1925.4+1727" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 19.5781180989 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="3.73908196072"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.24623"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.655223"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1255.69"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="291.373"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="17.4632"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.616" name="3FGL J1928.4+1838" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 19.6162738534 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.4685440124"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.4156"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1596.688843"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="292.113"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="18.6336"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.978" name="3FGL J1928.9+1739" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 18.9778259461 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="1.39569811871"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.63327"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.388174"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1773.74"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="292.237"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="17.6567"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.185" name="3FGL J1931.1+1659" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.1852011138 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="8.27884690056"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.3732"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1507.543945"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="292.779"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="16.9912"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.271" name="3FGL J1932.2+1916" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 19.2705722258 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-11" value="1.81336005239"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.48242"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="1344.174438"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1365.362427"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="293.058"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="19.2676"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.833" name="3FGL J1943.8+2518" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.8334106115 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.99685892592"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.35312"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1407.156006"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="295.971"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="25.3031"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.496" name="3FGL J1947.4-1121" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.4964623544 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="3.56227498671"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.27799"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1347.377197"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="296.857"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-11.3544"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.452" name="3FGL J1947.9-0743" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.4516966777 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.70067549224"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.39025"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1018.938232"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="296.979"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-7.7198"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.537" name="3FGL J1949.3+2433" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 20.537345589 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="1.99758482325"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.77319"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.628915"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1374.53"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="297.329"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="24.565"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.960" name="3FGL J1949.6+2355" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 19.9596855213 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.76397660584"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.29429"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2385.813965"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="297.41"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="23.925"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.656" name="3FGL J1951.8-1102" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 20.6558617714 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="4.99582099051"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.10477"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2906.124756"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="297.969"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-11.0336"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.606" name="3FGL J1954.8-1122" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 20.6062152425 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="2.63580606993"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.27128"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1015.460876"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="298.702"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-11.3771"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.592" name="3FGL J1958.1+2436" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 19.5923743156 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-15" value="3.68815043542"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.67881"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="13977.931641"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="299.526"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="24.6144"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.838" name="3FGL J2006.5-0939" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.8376256417 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.93976321321"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.43694"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="831.201843"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="301.628"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-9.6661"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.875" name="3FGL J2015.3-1431" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.8748030212 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-15" value="7.05649680534"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.77034"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="6306.856934"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="303.849"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-14.5315"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.699" name="3FGL J2023.6-1139" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.6991702003 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="2.55288357728"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.95852"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2030.828613"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="305.911"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-11.6517"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.382" name="3FGL J2026.8+2813" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 21.3816146773 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="2.71324477642"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.12562"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.508648"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="847.729"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="306.718"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="28.2313"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.564" name="3FGL J2030.5-1439" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.5635700551 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.04139126386"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.865"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="4840.437012"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="307.629"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-14.6543"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.760" name="3FGL J2039.0-1047" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 17.7600068334 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-12" value="2.21993712475"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="1.84318"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.155957"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1078.92"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="309.752"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-10.7984"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.704" name="3FGL J2042.1+2428" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.7039871918 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="3.1569710767"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.86698"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="4176.197754"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="310.529"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="24.4708"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.954" name="3FGL J2043.8+2741" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 20.9538237657 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="8.85259573979"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.43511"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="1338.684570"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="698.887329"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="310.95"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="27.6989"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.538" name="3FGL J2055.8+2539" type="PointSource">
+	<spectrum apply_edisp="false" type="PLSuperExpCutoff">
+	<!-- Source is 19.5382820632 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-11" value="4.05639272172"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index1" scale="-1.0" value="1.043"/>
+		<parameter free="0" max="1e5" min="1e1" name="Cutoff" scale="1.0" value="1275.191650"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="722.054932"/>
+		<parameter free="0" max="5" min="0" name="Index2" scale="1.0" value="1.000000"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="313.963"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="25.6666"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.672" name="3FGL J2103.7-1113" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 19.6722693939 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-13" value="5.95245966233"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="1.93787"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.373894"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="1505.9"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="315.942"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-11.2291"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.839" name="3FGL J2106.1+2505" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 19.8391116809 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="9.76536559949"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.52767"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="756.116272"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="316.53"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="25.098"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="17.898" name="3FGL J2107.1+2248" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 17.8979978317 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="7.28445624133"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.47651"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="881.434143"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="316.795"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="22.8038"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.472" name="3FGL J2110.3-1013" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 19.4716854094 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="8.38199648578"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.71188"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="392.452301"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="317.576"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-10.2232"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.122" name="3FGL J2129.6-0427" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.1224744497 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.09552915784"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.21753"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1006.385925"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="322.41"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-4.4647"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.754" name="3FGL J2131.5-0915" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.7544716936 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="1.97349569412"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.02441"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="2106.533691"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="322.891"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-9.2528"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.350" name="3FGL J2142.7+1957" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.3503522042 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="1.30474100694"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.00917"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="4202.151855"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="325.682"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="19.9575"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="20.319" name="3FGL J2143.5+1744" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 20.3193972058 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-10" value="1.25681298702"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.40372"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.0845498"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="323.08"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="325.896"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="17.7337"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.195" name="3FGL J2145.5+1007" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.1947326264 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-15" value="2.38744727689"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.5527"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="11257.347656"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="326.376"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.1303"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.045" name="3FGL J2145.7+0717" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 18.0446250351 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="2.30659978964"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.65646"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="628.458679"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="326.448"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="7.2972"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="18.533" name="3FGL J2147.2+0929" type="PointSource">
+	<spectrum apply_edisp="false" type="LogParabola">
+	<!-- Source is 18.5332334102 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="norm" scale="1e-11" value="5.5482684419"/>
+		<parameter free="0" max="5.0" min="0.0" name="alpha" scale="1.0" value="2.37702"/>
+		<parameter free="0" max="10.0" min="0.0" name="beta" scale="1.0" value="0.138363"/>
+		<parameter free="0" max="5e5" min="30" name="Eb" scale="1.0" value="365.904"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="326.81"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="9.498"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="19.414" name="3FGL J2149.7+0323" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 19.4142640784 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-13" value="3.14407327213"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.15064"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="1530.848633"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="327.441"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="3.384"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.338" name="3FGL J2152.9-0045" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.3384471348 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-14" value="2.58067764207"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="1.94765"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="3666.792725"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="328.23"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="-0.7526"/>
+	</spatialModel>
+</source>
+<source ROI_Center_Distance="21.719" name="3FGL J2159.8+1025" type="PointSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+	<!-- Source is 21.7191936738 degrees away from ROI center -->
+	<!-- Source is outside ROI, all parameters should remain fixed -->
+		<parameter free="0" max="1e4" min="1e-4" name="Prefactor" scale="1e-12" value="1.56420883191"/>
+		<parameter free="0" max="10.0" min="0.0" name="Index" scale="-1.0" value="2.63191"/>
+		<parameter free="0" max="5e5" min="30" name="Scale" scale="1.0" value="611.506348"/>
+	</spectrum>
+	<spatialModel type="SkyDirFunction">
+		<parameter free="0" max="360.0" min="-360.0" name="RA" scale="1.0" value="329.951"/>
+		<parameter free="0" max="90" min="-90" name="DEC" scale="1.0" value="10.4315"/>
+	</spatialModel>
+</source>
+
+<!-- Diffuse Sources -->
+<source name="GAL_V02" type="DiffuseSource">
+	<spectrum apply_edisp="false" type="PowerLaw">
+		<parameter free="1" max="10" min="0" name="Prefactor" scale="1" value="1"/>
+		<parameter free="0" max="1" min="-1" name="Index" scale="1.0" value="0"/>
+		<parameter free="0" max="2e2" min="5e1" name="Scale" scale="1.0" value="1e2"/>
+	</spectrum>
+	<spatialModel file="/nfs/slac/g/ki/ki08/kocevski/Likelihood/DiffuseModels/iso_P8R2_SOURCE_V6_v06.txt" type="MapCubeFunction">
+		<parameter free="0" max="1e3" min="1e-3" name="Normalization" scale="1.0" value="1.0"/>
+	</spatialModel>
+</source>
+<source name="EG_v02" type="DiffuseSource">
+	<spectrum apply_edisp="false" file="/nfs/slac/g/ki/ki08/kocevski/Likelihood/DiffuseModels/template_4years_P8_V2_scaled_trim.fits" type="FileFunction">
+		<parameter free="1" max="10" min="1e-2" name="Normalization" scale="1" value="1"/>
+	</spectrum>
+	<spatialModel type="ConstantValue">
+		<parameter free="0" max="10.0" min="0.0" name="Value" scale="1.0" value="1.0"/>
+	</spatialModel>
+</source>
+</source_library>

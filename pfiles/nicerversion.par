@@ -1,0 +1,4 @@
+version,s,h,"DUMMY",,,"NICER software version"
+clobber,b,h,yes,,,"Overwrite existing files?"
+chatter,i,h,1,0,5,"Verbosity level "
+mode,s,h,"ql",,,""

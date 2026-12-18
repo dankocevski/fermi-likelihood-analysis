@@ -1,0 +1,9 @@
+#  $Header$
+#          
+imfil,s,a,,,,"Enter the input image file"
+clnim,s,a,,,,"Enter output cleaned image name"
+sisreg,s,a,,,,"Enter output cleaning region file name"
+plotdv,s,a,,,,"Enter plotting device"
+plot,b,h,yes,,,"Draw plot?"
+pixcut,i,ql,,,,"Enter the heat factor"
+mode,s,h,"ql",,,

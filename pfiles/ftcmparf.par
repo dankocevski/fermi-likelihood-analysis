@@ -1,0 +1,6 @@
+infile,f,a," ",,,"Please enter typeII ARF filename"
+outfile,f,q," ",,,"Please enter output filename"
+cmpmode,s,q,,,,"Please enter expansion mode Squish or Expand"
+rows,s,h,"-",,,"Lists of rows to be squished/expanded"
+clobber,b,h,no,,,"Overwrite output file if it already exists ?"
+mode,s,h,"ql",,,"Mode"

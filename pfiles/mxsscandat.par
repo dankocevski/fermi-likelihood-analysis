@@ -1,0 +1,40 @@
+scanflist,f,a,"scancur.fits",,,"scancur file or file list (@filelist)"
+outfname,f,a,"test_scandat.fits",,,"output filename"
+pibandfname,f,a,"SSC_NOM",,,"PIBAND filename (DEF: 40-80, 80-200, 200-400, 40-400)"
+
+evtflist,f,a,"evtfile.fits",,,"Source event file or file list (@filelist)"
+bevtflist,f,a,"bgdfile.fits",,,"BGD event file or list file (@filelist)"
+
+srcregfile,f,a,"src.reg",,,"Source region filename"
+bgdregfile,f,a,"bgd.reg",,,"BGD region filename"
+bgdscale,r,a,-1.0,,,"BGD/Source region scale factor (if LC-type BGD, enter -1)"
+
+mjd_start,r,a,55100.0,,,"Start time (mjd)"
+mjd_end,r,a,55200.0,,,"End time (mjd)"
+
+phindx,r,a,2.1,,,"Spectrum powerlaw index (2.1)"
+nh,r,a,0.35,,,"Spectrum N_H (10^22 cm^-2) (0.35)"
+
+src_dcolphi_max,r,a,1.7,,,"Source region del(col_phi) max. (degree)"
+src_dcoltha_max,r,a,1.5,,,"Source region del(col_theta) max. (degree)"
+bgd_dcoltha_min,r,a,1.5,,,"Background region del(col_theta) min. (degree)"
+bgd_dcoltha_max,r,a,4.5,,,"Background region del(col_theta) max. (degree)"
+evt_colphi_max,r,a,38.5,,,"event col_phi max.(degree)"
+
+effcalc,i,a,1,,,"Efficiency calculation (0: No, 1: Yes)"
+attlist,f,a,"DEF",,,"Name of ATT list file"
+
+gtifile0,f,a,"DEF",,,"Name of CAM_0 GTI fits file"
+gtifile1,f,a,"DEF",,,"Name of CAM_1 GTI fits file"
+
+
+leapsecfile,f,h,"CALDB",,,"Input leap second file (or CALDB, REFDATA)"
+ssdockinfo,f,h,"CALDB",,,"File name of shuttle docking dates (or CALDB)"
+teldefssc,f,h,"CALDB",,,"List of SSC teldef files (or CALDB)"
+colssc,f,h,"CALDB",,,"List of SSC_H and SSC_Z collimator slat-plane position files (or CALDB)"
+quanteff,f,h,"CALDB",,,"List of SSC_H and SSC_Z quantum efficienty files (or CALDB)"
+
+clobber,b,h,"YES",,,"Overwrite existing output file? "
+chatter,i,h,1,,,"Chatter flag"
+history, b, h,"YES",,,"Write HISTORY keywords in copied HDU? "
+mode,s,h,"ql",,,"Mode"

@@ -1,0 +1,5 @@
+#  $Header$
+#
+infile,  s, a, "",     , , "Name of input FITS file: "
+outfile, s, a, "",     , , "Name of output FITS file: "
+mode,    s, h, "ql",   , , "Mode: "

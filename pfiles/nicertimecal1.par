@@ -1,0 +1,8 @@
+infile,  fr, a, "", , , "Input file name "
+calfile, fr, a, "", , , "Calibration coefficient file name "
+outfile, f, a, "", , , "Output file name (or INFILE) "
+auxcolumns, s, h, "NONE", , , "Auxiliary data columns for PI calculation (comma-separated)? "
+clobber, b, h, "NO", , , "Overwrite existing output file? "
+chatter, i, h, 2, 0, 5, "Verbosity level "
+history, b, h, "YES", , , "Write HISTORY keywords in copied HDU? "
+mode, s, h, "ql", , , "Mode"

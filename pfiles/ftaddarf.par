@@ -1,0 +1,5 @@
+list,s,a," ",,,"List of i/p ARFs to be added or ascii filename containing them"
+weights,s,a," ",,,"Weighting factors for i/p ARFs"
+outfile,s,a," ",,,"Name of output ARF to be created"
+clobber,b,h,no,,,"Overwrite output file if it already exists ?"
+mode,s,h,"ql",,,""

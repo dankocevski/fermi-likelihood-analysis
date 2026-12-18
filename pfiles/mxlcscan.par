@@ -1,0 +1,24 @@
+scandatfname,f,a,"gscandat.fits",,,"scandat filename"
+outfname,f,a,"glcscan.fits",,,"output filename"
+
+abs_colphi_min,r,a,1.0,,,"Minimum collimator-phi in scan (degree)"
+abs_colphi_max,r,a,38.0,,,"Maximum collimator-phi in scan (degree)"
+
+srctime_min,r,a,15.0,,,"Minimum source time (s) per scan"
+bgdtime_min,r,a,15.0,,,"Minimum background time (s) per scan"
+
+colexp_min,r,a,40.0,,,"Minimum collimator-area exposure (cm^2 s) per scan"
+
+scnts_min,i,a,1,,,"Minimum source counts (cnts) per scan"
+bcnts_min,i,a,1,,,"Minimum background counts (cnts) per scan"
+
+camlist,s,a,"0123456789ab",,,"gsc hex-ID list or ssc hz list (eg. 0123456789ab, hz)"
+
+hvsel,i,a,0,,,"HVsel (1: 1650V only, 2: 1550V only, else: no selection)"
+moondist,r,a,8.0,,,"Minumum Moon dist (degree) used in ssc case"
+
+
+clobber,b,h,"YES",,,"Overwrite existing output file? "
+chatter,i,h,1,,,"Chatter flag"
+history, b, h,"YES",,,"Write HISTORY keywords in copied HDU? "
+mode,s,h,"ql",,,"Mode"

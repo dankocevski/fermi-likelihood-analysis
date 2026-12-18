@@ -1,0 +1,18 @@
+wmapfname,f,a,"test_gwmap_mjd55058_55060.fits",,,"intput (wmap) filename"
+specfname,f,a,"NONE",,,"Source spectrum filename "
+bgdfname,f,a,"NONE",,,"Background spectrum filename "
+rmfname,f,a,"gscrsp.rmf",,,"Output RMF filename "
+
+gsclist,s,a,"0123456789ab",,,"gsc hex-ID list (eg. 0123456789ab)"
+dlpath,i,a,0,,,"Data downlink path (0: Low, 1: Med)"
+hvsel,i,a,0,,,"HVsel (1: 1650V only, 2: 1550V only, else: no selection)"
+
+leapsecfile,f,h,"REFDATA",,,"Input leap second file (or CALDB, REFDATA)"
+arfcorr,f,h,"CALDB",,,"List of ARF correction files (or CALDB)"
+hvbithist,f,h,"CALDB",,,"List of HVBIT history files (or CALDB)"
+rmffile,f,h,"CALDB",,,"List of RMF files (or CALDB)"
+
+clobber,b,h,"YES",,,"Overwrite existing output file? "
+chatter,i,h,1,,,"Chatter flag"
+history, b, h,"YES",,,"Write HISTORY keywords in copied HDU? "
+mode,s,h,"ql",,,"Mode"

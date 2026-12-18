@@ -1,0 +1,34 @@
+# $Header: /nfs/slac/g/glast/ground/cvs/ScienceTools-scons/map_tools/pfiles/test_map_tools.par,v 1.10 2009/01/28 17:59:43 vernaleo Exp $
+#---------------------------------------------------------------------------------------
+clobber,b,a,yes,,,Overwrite existing output file?:
+chatter,  i, h,   2,0,4 ,"Chattiness of output"
+debug, b, h, no,,,Debugging mode activated
+mode,     s, a,  "h",   , ,""
+# uncomment the following for interactive/replacement mode
+#mode,     s, a,  "ql",   , ,""
+
+#
+#---------------------------------------------------------------------------------------
+#
+infile,  f, a, "testCube.fits", , , "Name of the exposure cube input file:"
+table,   s, a,"",,,"name of tree or extension"
+cmfile,   f,a,"NONE",,,"Name of input count map file whose geometry to match (NONE for no count map)"
+outfile, f, a, "testCube2.fits", , , "Name of the exposure output file:"
+filter,  s, a, "", , , "filter expression"
+rspfunc,s,a,"DC1A",,,"response function type, for example SIMPLE, DC1A, or more recent version"
+layers,i,a,8,,,"layers"
+emin,r,a,31.6227766,,,"Minimium energy"
+eratio,r,a,3.16227766,,,"ratio between energies"
+#
+#---------------------------------------------------------------------------------------
+#Parameters for Spatial binning
+#
+npix,     i, a,  360,   , , "Total pixel size of the image in each axis: "
+npixy,    i, a,  180,   , , "Total pixel size of the image in y axis: "
+pixelsize, r, a, 1.0, , , "Image size [degrees/pixel]"
+xref,     r, a,    0,   , , "RA at the image center: "
+yref,     r, a,    0,   , , "DEC at the image center: "
+rot,      r, a,    0,   , , "Rotation angle of Y-axis relative to the physical coordinate: "
+projtype, s, a,"CAR",   , , "Projection Method  (CAR, SIN, TAN, ARC, NCP, GLS, MER, AIT, STG): "
+uselb,    b, a,"YES",   , , "use l,b instead of ra,dec :"
+#---------------------------------------------------------------------------------------

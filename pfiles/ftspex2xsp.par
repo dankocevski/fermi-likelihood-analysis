@@ -1,0 +1,4 @@
+infileroot,s,a," ",,,"Root for names of input SPEX files"
+outfileroot,s,a," ",,,"Root for names of output XSPEC files"
+clobber,b,h,"yes",,,"Overwrite output files ?"
+mode,s,h,"ql",,,"Mode"

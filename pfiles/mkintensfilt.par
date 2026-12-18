@@ -1,0 +1,5 @@
+infile,s,a," ",,,"Name of input light curve file"
+rateselection,s,a," ",,,"Rate selection to apply"
+outfile,s,a," ",,,"Name of output GTI file"
+clobber,b,h,"yes",,,"Overwrite output file ?"
+mode,s,h,"ql",,,"Mode"

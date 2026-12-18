@@ -1,0 +1,4 @@
+infile,f,a,,,,"Please enter input filename:"
+outfile,f,q," ",,,"Please enter output RSP filename:"
+clobber,b,h,no,,,"Overwrite output file if it already exists ?:"
+mode,s,h,"ql",,,"Mode"

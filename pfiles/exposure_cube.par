@@ -1,0 +1,31 @@
+# $Header: /nfs/slac/g/glast/ground/cvs/map_tools/pfiles/exposure_cube.par,v 1.21 2009/03/11 01:05:06 jchiang Exp $
+#---------------------------------------------------------------------------------------
+
+#---------------------------------------------------------------------------------------
+# General parameters
+#
+infile,   s, a, "", , , "Name of the space craft file:" 
+outfile,  f, a, "exposure_cube.fits", , , "Name of the output file:"
+#---------------------------------------------------------------------------------------
+
+#---------------------------------------------------------------------------------------
+zmin,     r, a, -1, -1.0, 1.0, "cos(thetazenith) minimum allowed" 
+tstart,   r, a,  ,   , , "start time"
+tstop,    r, a,  ,   , , "end time"  
+
+#---------------------------------------------------------------------------------------
+# Hidden parameters.
+filter,        s, h, , , ,"Filter expression"
+binsize,       r, h, 0.025, , , binsize for the function of theta
+pixelsize,     r, h, 1.0, , , "Image size [degrees/pixel]"
+phibins,       r, h, 15,  , , "Number of phi bins: set 0 to not use phi binning"
+avoid_saa,     b, h, "NO", "NO|YES",,avoid the SAA
+table,         s, h, "SC_DATA",,,"FT2 extension"
+outtable,      s, h, "Exposure",,,"Exposure cube extension"
+outtable2,      s, h, "WEIGHTED_EXPOSURE",,,"Weighted exposure cube extension"
+chatter,       i, h, 2, 0, 4, "Chattiness of output"
+clobber,       b, h, "yes", , , "Overwrite existing output files with new output files"
+debug,         b, h, "no", , , "Debugging mode activated"
+gui,           b, h, "no", , , "Gui mode activated"
+mode,          s, h, "ql", , ,"Mode of automatic parameters: h for batch, ql for interactive"
+#---------------------------------------------------------------------------------------
